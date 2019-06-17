@@ -1,8 +1,11 @@
 MyInvencibleLibrary consiste en un sistema cliente/servidor que permite el almacenamiento de galerías de imágenes con posibilidad de reponerse a fallos. El sistema cuenta con los siguientes elementos:
 
 ● ServerLibrary: Permite a múltiples clientes acceder a la información de MyInvincibleLibrary.
+
 ● RAID Library: permite el almacenamiento de las galerías y brinda redundancia al sistema.
+
 ● Metadata DB: base de datos NoSQL para el almacenamiento de la metadata de las imágenes.
+
 ● MyIDE: permite a los múltiples clientes gestionar la metadata de las galerías de imágenes.
 
 Una galería está conformada por un conjunto de imágenes. El sistema puede estar conformado por un conjunto de galerías.
