@@ -1,1 +1,1 @@
-![](https://github.com/Skryfall/MyInvincibleLibrary/blob/master/documentation/clases-cliente.png)
+![Cliente](https://github.com/Skryfall/MyInvincibleLibrary/blob/master/documentation/clases-cliente.png)
