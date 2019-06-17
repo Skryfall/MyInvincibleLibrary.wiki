@@ -1,4 +1,4 @@
-- Yo como usuario quiero que si se pierden archivos de un disco, se puedan recuperar por medio de un Raid 5.
 - Yo como usuario quiero una interfaz del programa en la que se vean todas las imagenes y sus detalles.
+- Yo como usuario quiero que si se pierden archivos de un disco, se puedan recuperar por medio de un Raid 5.
 - Yo como usuario quiero que las imagenes se guarden en un server externo y no en el cliente.
 - Yo como usuario quiero poder borrar, actualizar, e insertar imagenes.
