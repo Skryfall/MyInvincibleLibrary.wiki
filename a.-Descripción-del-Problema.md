@@ -14,7 +14,9 @@ RAID Library
 Se debe implementar una biblioteca que funcione como controlador de RAID 5. Esta biblioteca debe implementar al menos las funciones:
 
 ● Read.
+
 ● Write.
+
 ● Seek.
 
 Dichas funciones deben comportarse similar a las funciones tradicionales para leer/escribir/desplazarse en archivos. El controlador se encarga de gestionar los discos virtuales. Cada disco virtual es una única carpeta en el sistema de archivos donde se encuentran los bloques de cada archivo.
@@ -25,9 +27,13 @@ Metadata DB
 Es una base de datos NoSQL. La información debe almacenarse en archivos JSON o XML. Cada grupo debe definir la estructura de los archivos y la base de datos como tal. Para las imágenes es necesario, como mínimo, gestionar la siguiente información:
 
 ● Nombre de la imagen.
+
 ● Autor.
+
 ● Año de creación.
+
 ● Tamaño.
+
 ● Descripción.
 
 ServerLibrary
@@ -37,9 +43,12 @@ MyIDE
 Consiste en una aplicación que se instala en el cliente y sirve para poder acceder al servicio de MyInvencible. Debe ser implementado en C++ para Linux y además debe permitir las siguientes operaciones:
 
 ● Agregar metadata.
+
 ● Consultar metadata.
+
 ● Eliminar metadata (al eliminar la metadata debe eliminarse también la imagen asociada a esta
 metadata).
+
 ● Modificar metadata.
 
 Estas cuatro operaciones deben realizar siguiendo la sintaxis de SQL (INSERT, SELECT, DELETE y UPDATE). Las consultas en el IDE, además de devolver la metadata seleccionada debe agregar una opción para abrir la imagen asociada a la metadata que se despliegue después de ejecutar la consulta. Adicionalmente el IDE debe proveer la posibilidad de agregar galerías o imágenes. Esta funcionalidad no debe ser implementada mediante scripts.
